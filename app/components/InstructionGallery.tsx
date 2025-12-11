@@ -7,6 +7,7 @@ const steps = [
   "/step2.jpg",
   "/step3.jpg",
   "/step4.jpg",
+  "/step5.jpg",
 ];
 
 export default function InstructionGallery() {
